@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251f">
+<meta name="description" content="Build a thoughtful Christmas gift plan without blowing your budget. Free gift ideas, budget tracking, and a printable shopping list.">
+<title>GiftPilot — Make Christmas Feel Easy</title>
+<style>
+:root{--ink:#14251f;--muted:#65736c;--cream:#fbf8f1;--paper:#fffefa;--green:#174d3b;--green2:#236b50;--red:#bd4e43;--gold:#d7a84e;--line:#e8e3d8;--shadow:0 18px 50px rgba(23,45,35,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:rgba(251,248,241,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:10px;align-items:center;font-weight:850;letter-spacing:-.04em;font-size:1.25rem;text-decoration:none}.mark{width:34px;height:34px;border-radius:11px;background:var(--green);color:white;display:grid;place-items:center;font-size:18px}.navlinks{display:flex;gap:24px;align-items:center}.navlinks a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:650}.navlinks a:hover{color:var(--green)}.btn{border:0;border-radius:999px;padding:13px 20px;background:var(--green);color:white;font-weight:750;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:.18s}.btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.secondary{background:#e9efe9;color:var(--green)}.btn.outline{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn.small{padding:9px 14px;font-size:.88rem}
+.hero{padding:78px 0 64px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:#e9eee4;right:-110px;top:-120px;z-index:-1}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--red)}h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:.99;letter-spacing:-.065em;max-width:760px;margin:20px 0}.hero p{font-size:1.15rem;color:var(--muted);max-width:590px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.proof{display:flex;gap:18px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:.88rem}.proof span:before{content:"✓";color:var(--green2);font-weight:900;margin-right:7px}
+.section{padding:62px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:26px}.section h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.055em;line-height:1.05;margin:10px 0}.sub{color:var(--muted);max-width:590px;margin:0}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.planner{display:grid;grid-template-columns: .9fr 1.1fr;gap:22px;align-items:start}.form-panel{padding:28px}.result-panel{padding:28px;min-height:440px}.form-panel h3,.result-panel h3{font-size:1.3rem;letter-spacing:-.03em;margin:0 0 6px}.hint{color:var(--muted);font-size:.9rem;margin:0 0 22px}.field{margin:16px 0}.field label{display:block;font-weight:750;font-size:.88rem;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #dcded5;border-radius:12px;padding:12px 13px;background:white;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green2);box-shadow:0 0 0 3px #236b5018}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.range-row{display:flex;justify-content:space-between;align-items:center}.range-row output{font-weight:850;color:var(--green)}.range{width:100%;accent-color:var(--green2)}.checks{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#fff;color:var(--muted);font-size:.84rem;cursor:pointer}.chip[aria-pressed=true]{background:#e8f0e9;border-color:#b9cdbd;color:var(--green);font-weight:750}.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.empty{height:100%;display:grid;place-items:center;text-align:center;color:var(--muted);padding:40px 18px}.empty .gift{font-size:3rem;margin-bottom:12px}.empty strong{display:block;color:var(--ink);font-size:1.1rem}.ideas{display:grid;gap:12px;margin-top:20px}.idea{border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;grid-template-columns:1fr auto;gap:10px;background:white}.idea h4{margin:0 0 4px;font-size:1rem}.idea p{margin:0;color:var(--muted);font-size:.88rem}.price{font-weight:850;color:var(--green);white-space:nowrap}.idea small{display:block;color:var(--muted);margin-top:7px}.tag{display:inline-block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;font-weight:850;color:var(--red);margin-bottom:5px}.result-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.total{font-weight:850;color:var(--green);font-size:.9rem}.result-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:23px}.feature .ico{width:42px;height:42px;border-radius:14px;background:#edf1e8;display:grid;place-items:center;font-size:1.2rem;margin-bottom:15px}.feature h3{margin:0 0 6px;font-size:1.05rem}.feature p{margin:0;color:var(--muted);font-size:.92rem}
+.offer{background:var(--green);color:white;border-radius:28px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center;overflow:hidden;position:relative}.offer:after{content:"✳";font-size:220px;line-height:1;position:absolute;right:20px;bottom:-70px;color:#ffffff0d}.offer h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1;letter-spacing:-.05em;margin:10px 0 14px;max-width:570px}.offer p{color:#d4e2d9;max-width:540px}.offer .btn{background:#f2d79c;color:#28352b;position:relative;z-index:1}.offer-note{font-size:.8rem;color:#c0d1c6;margin-top:10px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq details{padding:18px 20px}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.fine{max-width:720px;margin-top:12px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#14251f;color:white;padding:12px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:20;font-size:.9rem}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.planner{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr}.offer{grid-template-columns:1fr;padding:30px}.offer:after{font-size:150px}.section-head{display:block}.navlinks a:not(.btn){display:none}.hero{padding:58px 0 48px}.result-panel{min-height:300px}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.two{grid-template-columns:1fr}.form-panel,.result-panel{padding:20px}.hero p{font-size:1rem}.proof{gap:10px}.idea{grid-template-columns:1fr}.price{grid-row:1}.faq{grid-template-columns:1fr}}
+@media print{header,.hero,.form-panel,.section:not(#planner-section),footer,.result-actions,.section-head .sub{display:none!important}body{background:white}.wrap{width:100%}.section{padding:0}.planner{display:block}.result-panel{border:0;box-shadow:none;padding:0}.result-panel:before{content:"My GiftPilot Christmas Plan";font-size:25px;font-weight:900}.idea{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="GiftPilot home"><span class="mark">✳</span>giftpilot</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#how">How it works</a><a href="#planner-section">Gift planner</a><a href="#faq">FAQ</a>
+      <a class="btn small" href="#planner-section">Build my plan <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><i></i> Less stress. More thoughtful gifts.</span>
+    <h1>Make Christmas feel easy.</h1>
+    <p>Tell GiftPilot who you’re shopping for and what you can spend. Get practical gift ideas, a budget-friendly plan, and a shopping list you can print.</p>
+    <div class="hero-actions"><a class="btn" href="#planner-section">Build a free gift plan <span aria-hidden="true">→</span></a><a class="btn secondary" href="#how">See how it works</a></div>
+    <div class="proof"><span>Free to use</span><span>No account needed</span><span>Your list stays on your device</span></div>
+  </div>
+</section>
+<section class="section" id="planner-section">
+  <div class="wrap">
+    <div class="section-head"><div><span class="eyebrow">Your personal gift assistant</span><h2>Build your gift plan</h2><p class="sub">A few details in, a useful shortlist out. Adjust the budget or preferences any time.</p></div></div>
+    <div class="planner">
+      <form class="panel form-panel" id="giftForm">
+        <h3>Who are you shopping for?</h3><p class="hint">Start with one person. You can make another plan afterward.</p>
+        <div class="field"><label for="person">Their relationship to you</label><select id="person"><option value="friend">Friend</option><option value="partner">Partner</option><option value="parent">Parent</option><option value="sibling">Sibling</option><option value="coworker">Coworker</option><option value="teen">Teen</option><option value="child">Child</option><option value="teacher">Teacher</option><option value="host">Host / neighbor</option></select></div>
+        <div class="two">
+          <div class="field"><label for="age">Age range</label><select id="age"><option value="any">Not sure / any</option><option value="child">Under 13</option><option value="teen">13–17</option><option value="young">18–29</option><option value="adult">30–49</option><option value="older">50+</option></select></div>
+          <div class="field"><label for="style">Their vibe</label><select id="style"><option value="practical">Practical</option><option value="cozy">Cozy / self-care</option><option value="tech">Tech / gadgets</option><option value="creative">Creative</option><option value="food">Food lover</option><option value="experience">Experiences</option><option value="fun">Funny / playful</option></select></div>
+        </div>
+        <div class="field"><div class="range-row"><label for="budget">Your total budget</label><output id="budgetOut" for="budget">$50</output></div><input class="range" type="range" id="budget" min="10" max="300" step="5" value="50"></div>
+        <div class="field"><label>What matters most?</label><div class="checks" id="priorities"><button type="button" class="chip" aria-pressed="true" data-value="useful">Useful</button><button type="button" class="chip" aria-pressed="false" data-value="personal">Personal</button><button type="button" class="chip" aria-pressed="false" data-value="memorable">Memorable</button><button type="button" class="chip" aria-pressed="false" data-value="low-cost">Low-cost</button></div></div>
+        <div class="field"><label for="notes">Anything else? <span style="font-weight:400;color:var(--muted)">(optional)</span></label><input id="notes" maxlength="100" placeholder="e.g. loves basketball, just moved, likes baking"></div>
+        <div class="form-actions"><button class="btn" type="submit">Generate gift ideas <span aria-hidden="true">→</span></button><button class="btn outline" type="reset" id="resetBtn">Reset</button></div>
+      </form>
+      <section class="panel result-panel" aria-live="polite" aria-label="Your gift ideas">
+        <div class="empty" id="emptyState"><div><div class="gift">🎁</div><strong>Your ideas will appear here.</strong><span>Choose a budget and a few preferences, then generate your plan.</span></div></div>
+        <div id="results" hidden>
+          <div class="result-top"><div><span class="eyebrow">Your shortlist</span><h3 id="resultTitle">A thoughtful plan</h3><p class="hint" id="resultDesc"></p></div><div class="total" id="totalLabel"></div></div>
+          <div class="ideas" id="ideaList"></div>
+          <div class="result-actions"><button class="btn small" id="printBtn" type="button">Print / save PDF</button><button class="btn secondary small" id="copyBtn" type="button">Copy list</button><button class="btn outline small" id="anotherBtn" type="button">Make another</button></div>
+          <p class="hint" style="margin-top:14px">Prices are rough planning estimates, not live quotes. Check product details, shipping, and availability before buying.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+<section class="section" id="how">
+ <div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">Simple by design</span><h2>From “I have no idea” to done.</h2><p class="sub">GiftPilot helps you make decisions. It doesn’t sell your information or require an account.</p></div></div>
+  <div class="feature-grid">
+   <article class="panel feature"><div class="ico">◎</div><h3>Set a real budget</h3><p>Choose what you can spend first. The ideas are sized around your budget instead of pushing you toward expensive gifts.</p></article>
+   <article class="panel feature"><div class="ico">✦</div><h3>Match their personality</h3><p>Pick a style and what matters most. Get a mix of useful, personal, and memorable options.</p></article>
+   <article class="panel feature"><div class="ico">▤</div><h3>Take your list with you</h3><p>Copy your shortlist or print it. Your entries are kept in this browser only.</p></article>
+  </div>
+ </div>
+</section>
+<section class="section">
+ <div class="wrap">
+  <div class="offer">
+   <div><span class="eyebrow" style="color:#f2d79c">For the last-minute planner</span><h2>A calmer Christmas starts with one small plan.</h2><p>Make your free shortlist now. Keep it simple, stay within your budget, and spend your time on the people—not the panic.</p></div>
+   <div><a class="btn" href="#planner-section">Create my free plan <span aria-hidden="true">→</span></a><div class="offer-note">Free planner · No sign-up · Works on mobile</div></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="faq">
+ <div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">Good to know</span><h2>Frequently asked questions</h2></div></div>
+  <div class="faq">
+   <details class="panel"><summary>Does GiftPilot cost anything?</summary><p>No. The planner and its idea generator run in your browser. There is no account or subscription.</p></details>
+   <details class="panel"><summary>Are these live product recommendations?</summary><p>No. These are gift concepts and estimated price ranges, not live listings. Search for the item with a retailer you trust and compare current prices.</p></details>
+   <details class="panel"><summary>Does the site save my information?</summary><p>Your form entries are not sent to a server. The page uses your browser memory only while it is open; refresh the page to clear the current plan.</p></details>
+   <details class="panel"><summary>Can I make a plan for more than one person?</summary><p>Yes. Make one shortlist, copy or print it, then select “Make another” and enter the next person.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#"><span class="mark">✳</span>giftpilot</a><span>Thoughtful gifts. Clear budgets. Less stress.</span></div><p class="fine">GiftPilot is an independent planning tool. Gift suggestions and price estimates are illustrative only; verify suitability, safety, current prices, shipping, and availability before purchasing. No retailer or product is endorsed. © <span id="year"></span> GiftPilot.</p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+ const $ = id => document.getElementById(id);
+ const budget = $('budget'), budgetOut = $('budgetOut');
+ const priorities = new Set(['useful']);
+ let currentIdeas = [];
+ $('year').textContent = new Date().getFullYear();
+ const catalog = {
+  practical:[
+   ['Everyday upgrade','A nicer version of something they use often: insulated bottle, quality notebook, or travel mug.',18,38,'Useful'],
+   ['Small organizer kit','A compact pouch, cable organizer, or desk tidy for everyday essentials.',12,28,'Useful'],
+   ['Personalized key tray','A small catch-all tray for keys, wallet, and pocket items.',15,30,'Personal'],
+   ['Warm accessory','A beanie, scarf, or soft socks in a color they wear.',15,35,'Cozy'],
+   ['Snack and drink bundle','Their favorite snacks or drinks arranged as a mini gift box.',12,30,'Low-cost']
+  ],
+  cozy:[
+   ['Comfort night bundle','Soft socks, a warm drink, and a favorite snack for a relaxed evening.',18,35,'Cozy'],
+   ['Soft throw blanket','A simple, useful blanket for the couch or bedroom.',22,45,'Cozy'],
+   ['At-home spa set','Hand cream, face masks, bath soak, or other gentle self-care items.',15,35,'Personal'],
+   ['Reading-hour kit','A bookshop gift card, bookmark, and a favorite treat.',18,40,'Memorable'],
+   ['Scent-free comfort set','A soft eye mask, cozy socks, and a calming playlist card.',12,28,'Low-cost']
+  ],
+  tech:[
+   ['Charging station refresh','A quality charging cable, cable clips, or a compact stand that fits their devices.',15,35,'Useful'],
+   ['Desk lighting','A small adjustable desk lamp or ambient light.',20,45,'Useful'],
+   ['Phone stand','A sturdy adjustable stand for video calls, recipes, or watching content.',10,25,'Low-cost'],
+   ['Gaming comfort add-on','A controller stand, desk mat, or headset hook compatible with their setup.',15,35,'Personal'],
+   ['Digital store credit','A gift card for a platform or service they already use.',15,40,'Memorable']
+  ],
+  creative:[
+   ['Creative starter kit','A small set of quality pens, markers, sketch paper, or craft supplies.',15,35,'Personal'],
+   ['Mini photo book','A small collection of shared memories printed as a keepsake.',18,40,'Memorable'],
+   ['Workshop experience','A beginner-friendly class or activity they can enjoy.',25,55,'Memorable'],
+   ['Inspiration notebook','A well-made notebook with a pen they will enjoy using.',12,28,'Useful'],
+   ['DIY project box','Supplies for one small project matched to their hobby.',15,35,'Low-cost']
+  ],
+  food:[
+   ['Local treat box','A selection of cookies, chocolates, or specialty snacks.',15,35,'Memorable'],
+   ['Coffee or tea sampler','A few interesting flavors with a mug or reusable infuser.',18,38,'Useful'],
+   ['Cooking helper','A useful kitchen tool they do not already own.',12,30,'Useful'],
+   ['Recipe night','Ingredients for a simple meal or dessert you can make together.',15,35,'Personal'],
+   ['Favorite-food gift card','A modest gift card to a place they already enjoy.',15,40,'Low-cost']
+  ],
+  experience:[
+   ['Movie night for two','Tickets or a home movie-night kit with snacks.',20,45,'Memorable'],
+   ['Coffee date','A planned coffee or dessert outing together.',12,30,'Personal'],
+   ['Local activity','A museum, mini-golf, skating, or other activity they would enjoy.',20,55,'Memorable'],
+   ['Class or lesson','A beginner class tied to something they are curious about.',25,60,'Personal'],
+   ['Adventure coupon','A handwritten promise for a low-cost outing you plan together.',0,15,'Low-cost']
+  ],
+  fun:[
+   ['Inside-joke gift','A small item that references a shared joke or memorable moment.',8,25,'Personal'],
+   ['Game-night pack','A quick party game, snacks, and a silly prize.',15,35,'Memorable'],
+   ['Custom playlist card','A playlist paired with a short note explaining the song choices.',0,12,'Low-cost'],
+   ['Novelty desk item','A playful desk accessory tied to their interests.',10,28,'Funny'],
+   ['Mystery snack challenge','A fun mix of unusual snacks for a taste-test together.',12,30,'Memorable']
+  ]
+ };
+ function toast(message){const t=$('toast');t.textContent=message;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),2200)}
+ budget.addEventListener('input',()=>budgetOut.textContent='$'+budget.value);
+ $('priorities').addEventListener('click',e=>{const b=e.target.closest('button[data-value]');if(!b)return;const v=b.dataset.value;if(priorities.has(v)){if(priorities.size>1)priorities.delete(v)}else priorities.add(v);$('priorities').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(priorities.has(x.dataset.value))))});
+ function makePlan(){
+  const amount=Number(budget.value), style=$('style').value, rel=$('person').selectedOptions[0].text, age=$('age').value, note=$('notes').value.trim();
+  let items=catalog[style].map((x,i)=>({name:x[0],desc:x[1],low:x[2],high:x[3],tag:x[4],score:0,index:i}));
+  items.forEach(x=>{if(priorities.has('useful')&&x.tag==='Useful')x.score+=3;if(priorities.has('personal')&&x.tag==='Personal')x.score+=3;if(priorities.has('memorable')&&x.tag==='Memorable')x.score+=3;if(priorities.has('low-cost')&&(x.high<=30))x.score+=3;if(x.high<=amount)x.score+=2;if(x.low>amount)x.score-=3});
+  items.sort((a,b)=>b.score-a.score);
+  const count=amount<25?2:amount<60?3:4;
+  currentIdeas=items.slice(0,count).map((x,i)=>({...x,estimate:Math.min(x.high,Math.max(x.low,Math.round(amount/count/5)*5))}));
+  $('emptyState').hidden=true;$('results').hidden=false;
+  $('resultTitle').textContent='Ideas for your '+rel.toLowerCase();
+  $('resultDesc').textContent=`${rel} · ${style[0].toUpperCase()+style.slice(1)} style${note?' · Note: '+note:''}`;
+  $('totalLabel').textContent='Budget: $'+amount;
+  $('ideaList').innerHTML=currentIdeas.map((x,i)=>`<article class="idea"><div><span class="tag">${escapeHtml(x.tag)}</span><h4>${i+1}. ${escapeHtml(x.name)}</h4><p>${escapeHtml(x.desc)}</p><small>Planning estimate · ${escapeHtml(age==='any'?'All ages':age==='child'?'Under 13':age==='teen'?'13–17':age==='young'?'18–29':age==='adult'?'30–49':'50+')}</small></div><div class="price">~$${x.estimate}</div></article>`).join('');
+  $('results').scrollIntoView({behavior:'smooth',block:'nearest'});
+ }
+ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ $('giftForm').addEventListener('submit',e=>{e.preventDefault();makePlan()});
+ $('resetBtn').addEventListener('click',()=>{setTimeout(()=>{budgetOut.textContent='$50';priorities.clear();priorities.add('useful');$('priorities').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.value==='useful')));$('results').hidden=true;$('emptyState').hidden=false;currentIdeas=[]},0)});
+ $('printBtn').addEventListener('click',()=>window.print());
+ $('copyBtn').addEventListener('click',async()=>{const text=currentIdeas.map((x,i)=>`${i+1}. ${x.name} — about $${x.estimate}\n${x.desc}`).join('\n\n');try{await navigator.clipboard.writeText(text);toast('Gift list copied')}catch(e){toast('Copy is unavailable in this browser; use Print / save PDF.')}});
+ $('anotherBtn').addEventListener('click',()=>{$('giftForm').scrollIntoView({behavior:'smooth'});$('results').hidden=true;$('emptyState').hidden=false;$('person').focus()});
+})();
+</script>
+</body>
+</html>
